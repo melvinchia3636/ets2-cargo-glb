@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local toolchain + cloned extractor sources
+.tools/
+
+# Build output
+src/*/bin/
+src/*/obj/
+
+# Generated / extracted game assets (large, copyrighted SCS content)
+raw/
+out/
