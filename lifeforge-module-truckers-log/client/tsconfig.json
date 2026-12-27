@@ -1,0 +1,16 @@
+{
+  "extends": "@lifeforge/configs/tsconfig/module.json",
+  "compilerOptions": {
+    "lib": ["ES2020", "DOM", "DOM.Iterable", "ES2024.Object", "ESNext.Collection"],
+    "paths": {
+      "@/manifest": ["./manifest.ts"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": [
+    "./src/**/*",
+    "./manifest.ts",
+    "./vite.config.ts",
+    "./contract.ts"
+  ]
+}

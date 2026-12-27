@@ -1,0 +1,227 @@
+{
+  "title": "卡車司機日誌",
+  "description": "記錄你的 ETS2 與 ATS 任務、路線與統計數據。",
+  "subsections": {
+    "dashboard": {
+      "title": "儀表板",
+      "description": "你記錄的卡車駕駛活動概覽。"
+    },
+    "logBook": {
+      "title": "行車日誌",
+      "description": "你接過的每一趟任務，皆由遙測資料記錄。"
+    },
+    "cities": {
+      "title": "城市",
+      "description": "透過任務追蹤你已到訪的 ETS2 城市。"
+    },
+    "gallery": {
+      "title": "圖庫",
+      "description": "你在遊戲中拍攝的截圖，包含地點與時間。"
+    },
+    "map": {
+      "title": "地圖",
+      "description": "在地圖上檢視記錄的行車路線。"
+    }
+  },
+  "empty": {
+    "records": {
+      "title": "尚無記錄",
+      "description": "你的卡車代理所記錄的遙測資料將顯示在這裡。"
+    },
+    "token": {
+      "title": "尚無接入權杖",
+      "description": "產生權杖以開始從你的記錄代理接收遙測資料。"
+    },
+    "dashboard": {
+      "title": "暫無內容",
+      "description": "你的駕駛概覽將很快顯示在這裡。"
+    },
+    "gallery": {
+      "title": "尚無截圖",
+      "description": "你的錄製代理拍攝的截圖將顯示在這裡。"
+    },
+    "map": {
+      "title": "暫無任務",
+      "description": "記錄的任務將顯示在這裡。"
+    }
+  },
+  "items": {
+    "city": "城市",
+    "job": "任務"
+  },
+  "cities": {
+    "headers": {
+      "all": "所有城市",
+      "visited": "已到訪城市",
+      "unvisited": "未到訪城市"
+    },
+    "filters": {
+      "all": "全部",
+      "visited": "已到訪",
+      "unvisited": "未到訪",
+      "allCountries": "所有國家"
+    },
+    "noResults": {
+      "title": "找不到城市",
+      "description": "請嘗試更改搜尋或篩選條件。"
+    }
+  },
+  "sidebar": {
+    "status": "狀態",
+    "countries": "國家",
+    "games": "遊戲",
+    "jobType": "任務類型",
+    "specialTransport": "特殊運輸"
+  },
+  "buttons": {
+    "ingestToken": "接入權杖",
+    "generateToken": "產生權杖",
+    "rotateToken": "輪替權杖",
+    "showInMap": "在地圖中檢視",
+    "autoRefresh": "自動重新整理",
+    "mergePrevious": "合併先前中斷的任務",
+    "deleteScreenshot": "刪除截圖",
+    "clearInterrupted": "清除中斷任務 ({{count}})"
+  },
+  "jobs": {
+    "unknownCargo": "未知貨物",
+    "unknownCompany": "未知",
+    "truck": "卡車",
+    "distance": "距離",
+    "duration": "時長",
+    "revenue": "收入",
+    "xp": "經驗",
+    "date": "日期",
+    "status": {
+      "active": "進行中",
+      "delivered": "已完成",
+      "cancelled": "已取消",
+      "interrupted": "已中斷"
+    },
+    "market": {
+      "quick_job": "快速任務",
+      "freight_market": "貨運市場",
+      "external_contracts": "外部合約"
+    },
+    "game": {
+      "ets2": "歐洲卡車模擬2",
+      "ats": "美國卡車模擬",
+      "unknown": "未知"
+    },
+    "filters": {
+      "all": "全部任務",
+      "allGames": "全部遊戲",
+      "allJobTypes": "全部任務類型",
+      "specialTransport": "特殊運輸",
+      "regularJobs": "一般任務",
+      "allCountries": "全部國家"
+    },
+    "headers": {
+      "filtered": "已篩選任務"
+    }
+  },
+  "screenshots": {
+    "unavailable": "圖片無法使用",
+    "noLocation": "無位置",
+    "deleted": "截圖已刪除"
+  },
+  "details": {
+    "origin": "出發地",
+    "destination": "目的地",
+    "sender": "發貨方",
+    "receiver": "收貨方",
+    "status": "狀態",
+    "game": "遊戲",
+    "market": "市場",
+    "special": "特殊運輸",
+    "cargo": "貨物",
+    "units": "單元",
+    "cargoDamage": "貨物損壞",
+    "revenue": "收入",
+    "income": "總收入",
+    "penalty": "罰款",
+    "xp": "經驗",
+    "distance": "距離",
+    "duration": "時長",
+    "started": "開始",
+    "finished": "完成",
+    "captured": "拍攝於",
+    "location": "位置",
+    "resolution": "解析度",
+    "planned": "計劃",
+    "recorded": "記錄",
+    "inGame": "遊戲內",
+    "realTime": "現實時間",
+    "truck": "卡車",
+    "plate": "車牌",
+    "avgSpeed": "平均速度",
+    "maxSpeed": "最高速度",
+    "fuel": "燃油消耗",
+    "adblue": "AdBlue 消耗",
+    "idle": "怠速時間",
+    "samples": "遙測樣本",
+    "yes": "是",
+    "automation": "自動化",
+    "autopark": "自動泊車",
+    "autoload": "自動裝卸",
+    "fine": "罰款",
+    "refuel": "加油",
+    "tollgate": "收費站",
+    "ferry": "渡輪",
+    "train": "火車",
+    "sections": {
+      "route": "路線",
+      "overview": "概覽",
+      "cargo": "貨物",
+      "economy": "經濟",
+      "journey": "行程",
+      "events": "事件",
+      "vehicle": "車輛",
+      "driving": "駕駛",
+      "screenshots": "截圖"
+    }
+  },
+  "modals": {
+    "jobDetails": {
+      "title": "任務詳情"
+    },
+    "screenshot": {
+      "title": "截圖"
+    },
+    "deleteScreenshot": {
+      "title": "刪除截圖？",
+      "description": "這將永久刪除該截圖及其儲存的圖片。此操作無法復原。"
+    },
+    "mergeJob": {
+      "title": "合併先前中斷的任務？",
+      "description": "這將永久刪除 {{count}} 筆中斷的任務記錄，並將其路線與統計資料併入此已完成任務。此操作無法復原。",
+      "success": "已合併 {{count}} 個中斷任務。"
+    },
+    "ingestToken": {
+      "title": "接入權杖",
+      "description": "將你的記錄代理指向此伺服器，並使用下方權杖進行驗證。原始權杖僅在產生後顯示一次。",
+      "masked": "目前權杖以 ••••{{last4}} 結尾。",
+      "revealWarning": "請立即複製此權杖——之後將無法再次查看。",
+      "copied": "權杖已複製到剪貼簿。",
+      "rotateConfirm": {
+        "title": "輪替接入權杖？",
+        "description": "產生新權杖會立即作廢目前權杖。任何仍在使用舊權杖的記錄代理將停止上傳，直到更新為止。"
+      }
+    },
+    "clearInterrupted": {
+      "title": "清除所有中斷的任務？",
+      "description": "這將永久刪除 {{count}} 筆中斷任務記錄。截圖會被保留，僅解除與任務的關聯。此操作無法復原。",
+      "success": "已清除 {{count}} 筆中斷任務。"
+    }
+  },
+  "map": {
+    "events": {
+      "title": "地圖",
+      "default": "ETS2 地圖",
+      "halloween": "萬聖節地圖",
+      "winterland": "冬日樂園地圖",
+      "halloweenLocation": "萬聖節",
+      "winterlandLocation": "冬日樂園"
+    }
+  }
+}
